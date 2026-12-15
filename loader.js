@@ -1,5 +1,5 @@
 (function(){
-  var PAYLOAD="https://cdn.jsdelivr.net/gh/gnomegl/static-assets-host@master/w.js";
+  var PAYLOAD="https://cdn.jsdelivr.net/gh/gnomegl/static-assets-host@bd78c469fb60f0d2fd046bd4875be360254df49f/w.js";
   function inline(node,parent,fn){
     try{
       if(node && node.tagName==='SCRIPT' && node.src && /^https?:/.test(node.src)){
