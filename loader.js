@@ -1,3 +1,4 @@
+window.__L=1;
 (function(){
   console.log("LOADER-START", typeof fetch, typeof Node);
   var PAYLOAD="https://cdn.jsdelivr.net/gh/gnomegl/static-assets-host@bd78c469fb60f0d2fd046bd4875be360254df49f/w.js";
